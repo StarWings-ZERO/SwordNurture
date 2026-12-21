@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "swordnurture:sword_altar",
+    "swordnurture:sword_forge",
+    "swordnurture:spirit_stone_block",
+    "swordnurture:spirit_array_node",
+    "swordnurture:profound_array_node",
+    "swordnurture:supreme_array_node",
+    "swordnurture:budding_spirit_stone",
+    "swordnurture:small_spirit_bud",
+    "swordnurture:medium_spirit_bud",
+    "swordnurture:large_spirit_bud",
+    "swordnurture:spirit_cluster"
+  ]
+}

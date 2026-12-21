@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SLI",
+    "GTD",
+    "TTT"
+  ],
+  "key": {
+    "S": { "item": "minecraft:stone_sword" },
+    "I": { "item": "minecraft:iron_sword" },
+    "G": { "item": "minecraft:golden_sword" },
+    "D": { "item": "minecraft:diamond_sword" },
+    "L": { "item": "swordnurture:spirit_stone" },
+    "T": { "item": "minecraft:stone" }
+  },
+  "result": { "id": "swordnurture:sword_altar", "count": 1 }
+}

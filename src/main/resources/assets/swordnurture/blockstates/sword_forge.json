@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "swordnurture:block/sword_forge" },
+    "facing=east":  { "model": "swordnurture:block/sword_forge", "y": 90 },
+    "facing=south": { "model": "swordnurture:block/sword_forge", "y": 180 },
+    "facing=west":  { "model": "swordnurture:block/sword_forge", "y": 270 }
+  }
+}

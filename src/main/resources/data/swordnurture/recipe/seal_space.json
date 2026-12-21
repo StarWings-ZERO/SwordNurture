@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SPS",
+    "POP",
+    "SPS"
+  ],
+  "key": {
+    "S": { "item": "swordnurture:spirit_stone" },
+    "P": { "item": "minecraft:ender_pearl" },
+    "O": { "item": "minecraft:obsidian" }
+  },
+  "result": { "id": "swordnurture:seal_space", "count": 1 }
+}

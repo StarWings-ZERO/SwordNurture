@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SGS",
+    "TWT",
+    "SGS"
+  ],
+  "key": {
+    "S": { "item": "swordnurture:spirit_stone" },
+    "G": { "item": "minecraft:glowstone_dust" },
+    "T": { "item": "minecraft:ghast_tear" },
+    "W": { "item": "minecraft:glass_bottle" }
+  },
+  "result": { "id": "swordnurture:cleansing_dew", "count": 1 }
+}

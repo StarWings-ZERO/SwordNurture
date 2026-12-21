@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "id": "swordnurture:sword_manual"
+    },
+    "title": {
+      "translate": "advancement.swordnurture.root.title"
+    },
+    "description": {
+      "translate": "advancement.swordnurture.root.description"
+    },
+    "background": "minecraft:textures/block/deepslate_bricks.png",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "has_manual": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "swordnurture:sword_manual"
+          }
+        ]
+      }
+    },
+    "has_spirit_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "swordnurture:spirit_stone"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_manual",
+      "has_spirit_stone"
+    ]
+  ]
+}

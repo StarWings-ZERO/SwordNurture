@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SRS",
+    "RTR",
+    "SRS"
+  ],
+  "key": {
+    "S": { "item": "swordnurture:spirit_stone" },
+    "R": { "item": "minecraft:redstone" },
+    "T": { "item": "minecraft:ghast_tear" }
+  },
+  "result": { "id": "swordnurture:seal_blood", "count": 1 }
+}

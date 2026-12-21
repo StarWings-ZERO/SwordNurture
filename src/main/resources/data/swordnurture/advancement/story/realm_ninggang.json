@@ -1,0 +1,23 @@
+{
+  "parent": "swordnurture:story/sword_awakening",
+  "display": {
+    "icon": {
+      "id": "swordnurture:spirit_crystal"
+    },
+    "title": {
+      "translate": "advancement.swordnurture.realm_ninggang.title"
+    },
+    "description": {
+      "translate": "advancement.swordnurture.realm_ninggang.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

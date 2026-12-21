@@ -1,0 +1,23 @@
+{
+  "parent": "swordnurture:story/blood_pact",
+  "display": {
+    "icon": {
+      "id": "swordnurture:sword_altar"
+    },
+    "title": {
+      "translate": "advancement.swordnurture.sword_awakening.title"
+    },
+    "description": {
+      "translate": "advancement.swordnurture.sword_awakening.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SMS",
+    "WIF",
+    "SOS"
+  ],
+  "key": {
+    "S": { "item": "swordnurture:spirit_stone" },
+    "M": { "item": "minecraft:iron_ingot" },
+    "W": { "item": "minecraft:oak_log" },
+    "I": { "item": "minecraft:ice" },
+    "F": { "item": "minecraft:blaze_powder" },
+    "O": { "item": "minecraft:obsidian" }
+  },
+  "result": { "id": "swordnurture:seal_elements", "count": 1 }
+}

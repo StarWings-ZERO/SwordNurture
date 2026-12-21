@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SFS",
+    "FMF",
+    "SFS"
+  ],
+  "key": {
+    "S": { "item": "swordnurture:spirit_stone" },
+    "F": { "item": "minecraft:feather" },
+    "M": { "item": "minecraft:phantom_membrane" }
+  },
+  "result": { "id": "swordnurture:seal_agility", "count": 1 }
+}

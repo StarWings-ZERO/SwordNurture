@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "swordnurture:block/medium_spirit_bud"
+  }
+}

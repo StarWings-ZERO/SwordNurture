@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=down":  { "model": "swordnurture:block/small_spirit_bud", "x": 180 },
+    "facing=east":  { "model": "swordnurture:block/small_spirit_bud", "x": 90, "y": 90 },
+    "facing=north": { "model": "swordnurture:block/small_spirit_bud", "x": 90 },
+    "facing=south": { "model": "swordnurture:block/small_spirit_bud", "x": 90, "y": 180 },
+    "facing=up":    { "model": "swordnurture:block/small_spirit_bud" },
+    "facing=west":  { "model": "swordnurture:block/small_spirit_bud", "x": 90, "y": 270 }
+  }
+}

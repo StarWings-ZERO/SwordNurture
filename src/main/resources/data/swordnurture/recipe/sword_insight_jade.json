@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "DLD",
+    "ABA"
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "B": { "item": "swordnurture:spirit_stone_block" },
+    "D": { "item": "minecraft:diamond" },
+    "L": { "item": "minecraft:lapis_block" }
+  },
+  "result": { "id": "swordnurture:sword_insight_jade", "count": 1 }
+}

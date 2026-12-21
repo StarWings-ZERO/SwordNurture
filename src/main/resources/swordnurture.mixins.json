@@ -1,0 +1,36 @@
+{
+	"required": true,
+	"package": "com.starwings.swordnurture.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"ExampleMixin",
+		"ServerPlayerEntityCombatMixin",
+		"MinecraftClientUseMixin",
+		"LivingEntityLethalRescueMixin",
+		"SkyCleaveNetworkHandlerMixin",
+		"SkyCleaveFallMixin",
+		"VoidWalkPlayerMixin",
+		"VoidWalkMobTargetMixin",
+		"BoundSwordItemEntityMixin"
+	],
+	"client": [
+		"SwordFlightLivingRendererMixin",
+		"SwordFlightPlayerModelMixin",
+		"MouseWheelMixin",
+		"HeldItemRendererMixin",
+		"SkyCleaveClientPlayerMixin",
+		"SkyCleaveCameraMixin",
+		"SkyCleaveGameRendererMixin",
+		"VoidWalkOverlayMixin",
+		"VoidWalkEntityRendererMixin",
+		"VoidWalkShadowMixin",
+		"VoidWalkHeldItemFeatureMixin",
+		"CrimsonFogMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

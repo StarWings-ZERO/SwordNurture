@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SES",
+    "BDB",
+    "SES"
+  ],
+  "key": {
+    "S": { "item": "minecraft:soul_sand" },
+    "E": { "item": "minecraft:echo_shard" },
+    "B": { "item": "swordnurture:spirit_stone_block" },
+    "D": { "item": "minecraft:diamond" }
+  },
+  "result": { "id": "swordnurture:soul_sword_core", "count": 1 }
+}

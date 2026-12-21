@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "AFA",
+    "SAS"
+  ],
+  "key": {
+    "S": { "item": "swordnurture:spirit_stone" },
+    "A": { "item": "minecraft:amethyst_shard" },
+    "F": { "item": "minecraft:blaze_powder" }
+  },
+  "result": { "id": "swordnurture:spirit_crystal", "count": 1 }
+}

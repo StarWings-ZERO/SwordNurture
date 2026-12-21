@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "swordnurture:spirit_stone",
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": { "type": "minecraft:uniform", "min": 2, "max": 6 }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": { "type": "minecraft:uniform", "min": 1, "max": 2 },
+      "entries": [
+        { "type": "minecraft:item", "name": "swordnurture:seal_space", "weight": 8 },
+        { "type": "minecraft:item", "name": "swordnurture:seal_agility", "weight": 10 },
+        { "type": "minecraft:item", "name": "swordnurture:seal_guardian", "weight": 10 },
+        { "type": "minecraft:item", "name": "swordnurture:seal_blood", "weight": 8 },
+        { "type": "minecraft:item", "name": "swordnurture:seal_elements", "weight": 9 },
+        { "type": "minecraft:item", "name": "swordnurture:seal_soul", "weight": 8 },
+        { "type": "minecraft:item", "name": "swordnurture:formation_diagram", "weight": 7 },
+        { "type": "minecraft:item", "name": "swordnurture:sword_insight_jade", "weight": 5 },
+        { "type": "minecraft:item", "name": "swordnurture:cleansing_dew", "weight": 5 }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        { "type": "minecraft:item", "name": "minecraft:iron_sword", "weight": 12 },
+        { "type": "minecraft:item", "name": "minecraft:golden_sword", "weight": 8 },
+        { "type": "minecraft:item", "name": "minecraft:amethyst_shard", "weight": 12, "functions": [{ "function": "minecraft:set_count", "count": { "type": "minecraft:uniform", "min": 2, "max": 5 } }] },
+        { "type": "minecraft:empty", "weight": 15 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "swordnurture:story/sword_awakening",
+  "display": {
+    "icon": {
+      "id": "swordnurture:seal_agility"
+    },
+    "title": {
+      "translate": "advancement.swordnurture.sword_flight.title"
+    },
+    "description": {
+      "translate": "advancement.swordnurture.sword_flight.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

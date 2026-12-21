@@ -1,0 +1,23 @@
+{
+  "parent": "swordnurture:story/realm_jianxin",
+  "display": {
+    "icon": {
+      "id": "swordnurture:taixu_essence"
+    },
+    "title": {
+      "translate": "advancement.swordnurture.realm_taixu.title"
+    },
+    "description": {
+      "translate": "advancement.swordnurture.realm_taixu.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

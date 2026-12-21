@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "swordnurture:block/spirit_stone_block"
+  }
+}

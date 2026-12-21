@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CBC",
+    "BEB",
+    "CBC"
+  ],
+  "key": {
+    "C": { "item": "minecraft:crying_obsidian" },
+    "B": { "item": "swordnurture:spirit_stone_block" },
+    "E": { "item": "minecraft:ender_eye" }
+  },
+  "result": { "id": "swordnurture:supreme_array_node", "count": 1 }
+}

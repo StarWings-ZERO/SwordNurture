@@ -1,0 +1,23 @@
+{
+  "parent": "swordnurture:story/root",
+  "display": {
+    "icon": {
+      "id": "swordnurture:sword_insight_jade"
+    },
+    "title": {
+      "translate": "advancement.swordnurture.sword_stele_insight.title"
+    },
+    "description": {
+      "translate": "advancement.swordnurture.sword_stele_insight.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

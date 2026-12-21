@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:book" },
+    { "item": "swordnurture:spirit_stone" }
+  ],
+  "result": { "id": "swordnurture:sword_manual", "count": 1 }
+}

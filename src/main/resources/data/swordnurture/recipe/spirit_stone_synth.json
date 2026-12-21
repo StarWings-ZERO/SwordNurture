@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LAL",
+    "AGA",
+    "LAL"
+  ],
+  "key": {
+    "L": { "item": "minecraft:lapis_lazuli" },
+    "A": { "item": "minecraft:amethyst_shard" },
+    "G": { "item": "minecraft:glowstone_dust" }
+  },
+  "result": { "id": "swordnurture:spirit_stone", "count": 2 }
+}

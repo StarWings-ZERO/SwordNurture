@@ -1,0 +1,23 @@
+{
+  "parent": "swordnurture:story/realm_ninggang",
+  "display": {
+    "icon": {
+      "id": "swordnurture:soul_sword_core"
+    },
+    "title": {
+      "translate": "advancement.swordnurture.realm_jianxin.title"
+    },
+    "description": {
+      "translate": "advancement.swordnurture.realm_jianxin.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

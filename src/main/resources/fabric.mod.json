@@ -1,0 +1,39 @@
+{
+	"schemaVersion": 1,
+	"id": "swordnurture",
+	"version": "${version}",
+	"name": "养剑 (SwordNurture)",
+	"description": "东方仙侠本命剑养成模组：滴血立契、剑坛聚灵、三阶剑阵、铸剑炉重铸、悟剑碑奇遇、七大流派神通与 3D《养剑录》沉浸古籍。",
+	"authors": [
+		"StarWings"
+	],
+	"contact": {
+		"homepage": "https://github.com/StarWings-ZERO/SwordNurture",
+		"sources": "https://github.com/StarWings-ZERO/SwordNurture",
+		"issues": "https://github.com/StarWings-ZERO/SwordNurture/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/swordnurture/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.starwings.swordnurture.SwordNurture"
+		],
+		"client": [
+			"com.starwings.swordnurture.client.SwordNurtureClient"
+		],
+		"fabric-datagen": [
+			"com.starwings.swordnurture.SwordNurtureDataGenerator"
+		]
+	},
+	"mixins": [
+		"swordnurture.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*",
+		"player-animator": ">=2.0.0"
+	}
+}

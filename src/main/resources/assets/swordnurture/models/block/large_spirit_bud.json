@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "swordnurture:block/large_spirit_bud"
+  }
+}

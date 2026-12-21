@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "ALA",
+    "SAS"
+  ],
+  "key": {
+    "S": { "item": "swordnurture:spirit_stone" },
+    "A": { "item": "minecraft:amethyst_shard" },
+    "L": { "item": "minecraft:soul_lantern" }
+  },
+  "result": { "id": "swordnurture:seal_soul", "count": 1 }
+}

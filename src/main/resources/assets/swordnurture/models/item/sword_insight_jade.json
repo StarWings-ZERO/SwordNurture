@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "swordnurture:item/sword_insight_jade"
+  }
+}

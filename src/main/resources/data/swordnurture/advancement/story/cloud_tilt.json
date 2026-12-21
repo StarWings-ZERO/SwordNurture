@@ -1,0 +1,23 @@
+{
+  "parent": "swordnurture:story/realm_taixu",
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_sword"
+    },
+    "title": {
+      "translate": "advancement.swordnurture.cloud_tilt.title"
+    },
+    "description": {
+      "translate": "advancement.swordnurture.cloud_tilt.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

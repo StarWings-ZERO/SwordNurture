@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SAS",
+    "ABA",
+    "SAS"
+  ],
+  "key": {
+    "S": { "item": "minecraft:stone_bricks" },
+    "A": { "item": "minecraft:amethyst_shard" },
+    "B": { "item": "swordnurture:spirit_stone_block" }
+  },
+  "result": { "id": "swordnurture:spirit_array_node", "count": 1 }
+}

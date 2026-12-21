@@ -1,0 +1,25 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_dragon_bone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "swordnurture:dragon_bone"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_dragon_bone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "swordnurture:taixu_essence"
+    ]
+  }
+}

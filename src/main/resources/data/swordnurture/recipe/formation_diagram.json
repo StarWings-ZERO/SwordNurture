@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "PSP",
+    " I "
+  ],
+  "key": {
+    "P": { "item": "minecraft:paper" },
+    "S": { "item": "swordnurture:spirit_stone" },
+    "I": { "item": "minecraft:ink_sac" }
+  },
+  "result": { "id": "swordnurture:formation_diagram", "count": 1 }
+}

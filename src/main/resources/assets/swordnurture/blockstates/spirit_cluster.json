@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=down":  { "model": "swordnurture:block/spirit_cluster", "x": 180 },
+    "facing=east":  { "model": "swordnurture:block/spirit_cluster", "x": 90, "y": 90 },
+    "facing=north": { "model": "swordnurture:block/spirit_cluster", "x": 90 },
+    "facing=south": { "model": "swordnurture:block/spirit_cluster", "x": 90, "y": 180 },
+    "facing=up":    { "model": "swordnurture:block/spirit_cluster" },
+    "facing=west":  { "model": "swordnurture:block/spirit_cluster", "x": 90, "y": 270 }
+  }
+}

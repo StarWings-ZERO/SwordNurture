@@ -1,0 +1,40 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_spirit_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "swordnurture:spirit_stone"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_spirit_stone"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "swordnurture:sword_manual",
+      "swordnurture:sword_altar",
+      "swordnurture:sword_forge",
+      "swordnurture:formation_diagram",
+      "swordnurture:spirit_stone_block",
+      "swordnurture:spirit_array_node",
+      "swordnurture:profound_array_node",
+      "swordnurture:supreme_array_node",
+      "swordnurture:spirit_crystal",
+      "swordnurture:cleansing_dew",
+      "swordnurture:seal_space",
+      "swordnurture:seal_agility",
+      "swordnurture:seal_guardian",
+      "swordnurture:seal_blood",
+      "swordnurture:seal_elements",
+      "swordnurture:seal_soul"
+    ]
+  }
+}

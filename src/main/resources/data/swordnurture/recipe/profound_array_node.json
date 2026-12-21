@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DSD",
+    "SNS",
+    "DSD"
+  ],
+  "key": {
+    "D": { "item": "minecraft:deepslate_bricks" },
+    "S": { "item": "swordnurture:spirit_stone" },
+    "N": { "item": "swordnurture:spirit_array_node" }
+  },
+  "result": { "id": "swordnurture:profound_array_node", "count": 1 }
+}

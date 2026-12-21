@@ -1,0 +1,23 @@
+{
+  "parent": "swordnurture:story/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": {
+      "translate": "advancement.swordnurture.blood_pact.title"
+    },
+    "description": {
+      "translate": "advancement.swordnurture.blood_pact.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

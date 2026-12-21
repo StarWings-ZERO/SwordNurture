@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_spirit_stone_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "swordnurture:spirit_stone_block"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_spirit_stone_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "swordnurture:soul_sword_core",
+      "swordnurture:sword_insight_jade"
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "sword_insert": {
+    "subtitle": "subtitles.swordnurture.sword_insert",
+    "sounds": [
+      "swordnurture:sword_insert"
+    ]
+  },
+  "sword_draw": {
+    "subtitle": "subtitles.swordnurture.sword_draw",
+    "sounds": [
+      "swordnurture:sword_draw"
+    ]
+  },
+  "sword_call": {
+    "subtitle": "subtitles.swordnurture.sword_call",
+    "sounds": [
+      "swordnurture:sword_call"
+    ]
+  },
+  "myriad_summon_ring": {
+    "subtitle": "subtitles.swordnurture.myriad_summon_ring",
+    "sounds": [
+      "swordnurture:myriad_summon_ring"
+    ]
+  },
+  "myriad_whoosh_light": {
+    "subtitle": "subtitles.swordnurture.myriad_whoosh_light",
+    "sounds": [
+      "swordnurture:myriad_whoosh_light"
+    ]
+  },
+  "myriad_blade_flick": {
+    "subtitle": "subtitles.swordnurture.myriad_blade_flick",
+    "sounds": [
+      "swordnurture:myriad_blade_flick_1",
+      "swordnurture:myriad_blade_flick_2"
+    ]
+  },
+  "myriad_slash_hit": {
+    "subtitle": "subtitles.swordnurture.myriad_slash_hit",
+    "sounds": [
+      "swordnurture:myriad_slash_hit"
+    ]
+  },
+  "myriad_impact_stab": {
+    "subtitle": "subtitles.swordnurture.myriad_impact_stab",
+    "sounds": [
+      "swordnurture:myriad_impact_stab"
+    ]
+  },
+  "myriad_giant_sweep": {
+    "subtitle": "subtitles.swordnurture.myriad_giant_sweep",
+    "sounds": [
+      "swordnurture:myriad_giant_sweep"
+    ]
+  }
+}

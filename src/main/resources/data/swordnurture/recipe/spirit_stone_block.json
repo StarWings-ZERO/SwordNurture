@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SSS",
+    "SSS"
+  ],
+  "key": {
+    "S": { "item": "swordnurture:spirit_stone" }
+  },
+  "result": { "id": "swordnurture:spirit_stone_block", "count": 1 }
+}

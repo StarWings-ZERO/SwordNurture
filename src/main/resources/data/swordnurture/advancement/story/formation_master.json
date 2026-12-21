@@ -1,0 +1,23 @@
+{
+  "parent": "swordnurture:story/root",
+  "display": {
+    "icon": {
+      "id": "swordnurture:supreme_array_node"
+    },
+    "title": {
+      "translate": "advancement.swordnurture.formation_master.title"
+    },
+    "description": {
+      "translate": "advancement.swordnurture.formation_master.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

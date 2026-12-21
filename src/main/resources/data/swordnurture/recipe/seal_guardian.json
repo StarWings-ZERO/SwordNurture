@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SIS",
+    "IHI",
+    "SIS"
+  ],
+  "key": {
+    "S": { "item": "swordnurture:spirit_stone" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "H": { "item": "minecraft:shield" }
+  },
+  "result": { "id": "swordnurture:seal_guardian", "count": 1 }
+}
